@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+<defs>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#1FC8FF"/><stop offset="1" stop-color="#B65CFF"/></linearGradient>
+<linearGradient id="scan" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#1FC8FF" stop-opacity="0"/><stop offset="1" stop-color="#1FC8FF" stop-opacity=".35"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1FC8FF" stroke-opacity=".06"/></pattern>
+<clipPath id="cam"><rect x="670" y="22" width="510" height="216" rx="10"/></clipPath>
+</defs>
+<style>
+.t{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.box{fill:none;stroke-width:1.6;opacity:0;animation:pop 6s infinite}
+.lab{font-size:9px;opacity:0;animation:pop 6s infinite}
+@keyframes pop{0%{opacity:0}6%{opacity:1}80%{opacity:1}90%{opacity:0}100%{opacity:0}}
+.scan{animation:sc 6s linear infinite}
+@keyframes sc{0%{transform:translateY(-60px)}75%{transform:translateY(240px)}100%{transform:translateY(240px)}}
+.cur{animation:bl 1s step-end infinite}@keyframes bl{50%{opacity:0}}
+.rec{animation:bl 1.4s step-end infinite}
+</style>
+<rect width="1200" height="260" rx="14" fill="#050607"/>
+<rect width="1200" height="260" rx="14" fill="url(#grid)"/>
+<rect x="1" y="1" width="1198" height="258" rx="14" fill="none" stroke="url(#g)" stroke-opacity=".5"/>
+<text x="56" y="70" class="t" font-size="14" fill="#1FC8FF" letter-spacing="3">&gt; COMPUTER VISION / MULTI-OBJECT TRACKING</text>
+<text x="54" y="138" class="t" font-size="58" font-weight="700" fill="url(#g)">People Counter</text>
+<text x="56" y="174" class="t" font-size="17" fill="#C9D4E0">YOLO11 + ByteTrack · in / out counting<tspan class="cur" fill="#1FC8FF">_</tspan></text>
+<rect x="56" y="198" width="129" height="28" rx="14" fill="#1FC8FF" fill-opacity=".12" stroke="#1FC8FF" stroke-opacity=".7"/>
+<text x="69" y="217" class="t" font-size="13" fill="#1FC8FF">7 in · 7 out</text>
+<rect x="197.2" y="198" width="129" height="28" rx="14" fill="#B65CFF" fill-opacity=".12" stroke="#B65CFF" stroke-opacity=".7"/>
+<text x="210.2" y="217" class="t" font-size="13" fill="#B65CFF">2 exit doors</text>
+<rect x="338.4" y="198" width="138" height="28" rx="14" fill="#1FC8FF" fill-opacity=".12" stroke="#1FC8FF" stroke-opacity=".7"/>
+<text x="351.4" y="217" class="t" font-size="13" fill="#1FC8FF">faces blurred</text>
+<rect x="670" y="22" width="510" height="216" rx="10" fill="#08111C" stroke="#1FC8FF" stroke-opacity=".35"/>
+<g clip-path="url(#cam)">
+<ellipse cx="989.5" cy="89.5" rx="13.5" ry="8.1" fill="#1A2A3C"/>
+<circle cx="989.5" cy="72.4" r="9.0" fill="#2B3F55"/>
+<ellipse cx="721.2" cy="89.7" rx="13.5" ry="8.1" fill="#1A2A3C"/>
+<circle cx="721.2" cy="72.6" r="9.0" fill="#2B3F55"/>
+<ellipse cx="831.7" cy="89.8" rx="13.5" ry="8.1" fill="#1A2A3C"/>
+<circle cx="831.7" cy="72.7" r="9.0" fill="#2B3F55"/>
+<ellipse cx="1038.2" cy="90.0" rx="13.5" ry="8.1" fill="#1A2A3C"/>
+<circle cx="1038.2" cy="72.9" r="9.0" fill="#2B3F55"/>
+<ellipse cx="687.9" cy="90.3" rx="13.5" ry="8.1" fill="#1A2A3C"/>
+<circle cx="687.9" cy="73.2" r="9.0" fill="#2B3F55"/>
+<ellipse cx="891.1" cy="90.9" rx="13.5" ry="8.1" fill="#1A2A3C"/>
+<circle cx="891.1" cy="73.8" r="9.0" fill="#2B3F55"/>
+<ellipse cx="1017.4" cy="91.4" rx="13.5" ry="8.1" fill="#1A2A3C"/>
+<circle cx="1017.4" cy="74.3" r="9.0" fill="#2B3F55"/>
+<ellipse cx="749.2" cy="92.0" rx="13.5" ry="8.1" fill="#1A2A3C"/>
+<circle cx="749.2" cy="74.9" r="9.0" fill="#2B3F55"/>
+<ellipse cx="1132.3" cy="92.1" rx="13.5" ry="8.1" fill="#1A2A3C"/>
+<circle cx="1132.3" cy="75.0" r="9.0" fill="#2B3F55"/>
+<ellipse cx="955.3" cy="92.3" rx="13.5" ry="8.1" fill="#1A2A3C"/>
+<circle cx="955.3" cy="75.2" r="9.0" fill="#2B3F55"/>
+<ellipse cx="801.9" cy="92.6" rx="13.5" ry="8.1" fill="#1A2A3C"/>
+<circle cx="801.9" cy="75.5" r="9.0" fill="#2B3F55"/>
+<ellipse cx="772.8" cy="93.2" rx="13.5" ry="8.1" fill="#1A2A3C"/>
+<circle cx="772.8" cy="76.1" r="9.0" fill="#2B3F55"/>
+<ellipse cx="1097.4" cy="93.8" rx="13.5" ry="8.1" fill="#1A2A3C"/>
+<circle cx="1097.4" cy="76.7" r="9.0" fill="#2B3F55"/>
+<ellipse cx="1069.6" cy="95.6" rx="13.5" ry="8.1" fill="#1A2A3C"/>
+<circle cx="1069.6" cy="78.5" r="9.0" fill="#2B3F55"/>
+<ellipse cx="865.3" cy="95.7" rx="13.5" ry="8.1" fill="#1A2A3C"/>
+<circle cx="865.3" cy="78.6" r="9.0" fill="#2B3F55"/>
+<ellipse cx="926.5" cy="96.7" rx="13.5" ry="8.1" fill="#1A2A3C"/>
+<circle cx="926.5" cy="79.6" r="9.0" fill="#2B3F55"/>
+<ellipse cx="699.4" cy="125.4" rx="16.5" ry="9.9" fill="#1A2A3C"/>
+<circle cx="699.4" cy="104.5" r="11.0" fill="#2B3F55"/>
+<ellipse cx="1029.9" cy="125.8" rx="16.5" ry="9.9" fill="#1A2A3C"/>
+<circle cx="1029.9" cy="104.9" r="11.0" fill="#2B3F55"/>
+<ellipse cx="729.7" cy="126.5" rx="16.5" ry="9.9" fill="#1A2A3C"/>
+<circle cx="729.7" cy="105.6" r="11.0" fill="#2B3F55"/>
+<ellipse cx="990.8" cy="127.2" rx="16.5" ry="9.9" fill="#1A2A3C"/>
+<circle cx="990.8" cy="106.3" r="11.0" fill="#2B3F55"/>
+<ellipse cx="842.9" cy="127.3" rx="16.5" ry="9.9" fill="#1A2A3C"/>
+<circle cx="842.9" cy="106.4" r="11.0" fill="#2B3F55"/>
+<ellipse cx="773.3" cy="128.3" rx="16.5" ry="9.9" fill="#1A2A3C"/>
+<circle cx="773.3" cy="107.4" r="11.0" fill="#2B3F55"/>
+<ellipse cx="1092.3" cy="128.8" rx="16.5" ry="9.9" fill="#1A2A3C"/>
+<circle cx="1092.3" cy="107.9" r="11.0" fill="#2B3F55"/>
+<ellipse cx="912.7" cy="129.5" rx="16.5" ry="9.9" fill="#1A2A3C"/>
+<circle cx="912.7" cy="108.6" r="11.0" fill="#2B3F55"/>
+<ellipse cx="805.0" cy="129.6" rx="16.5" ry="9.9" fill="#1A2A3C"/>
+<circle cx="805.0" cy="108.7" r="11.0" fill="#2B3F55"/>
+<ellipse cx="1127.1" cy="130.2" rx="16.5" ry="9.9" fill="#1A2A3C"/>
+<circle cx="1127.1" cy="109.3" r="11.0" fill="#2B3F55"/>
+<ellipse cx="883.1" cy="130.5" rx="16.5" ry="9.9" fill="#1A2A3C"/>
+<circle cx="883.1" cy="109.6" r="11.0" fill="#2B3F55"/>
+<ellipse cx="1059.4" cy="131.0" rx="16.5" ry="9.9" fill="#1A2A3C"/>
+<circle cx="1059.4" cy="110.1" r="11.0" fill="#2B3F55"/>
+<ellipse cx="952.2" cy="131.9" rx="16.5" ry="9.9" fill="#1A2A3C"/>
+<circle cx="952.2" cy="111.0" r="11.0" fill="#2B3F55"/>
+<ellipse cx="1069.9" cy="168.9" rx="21.0" ry="12.6" fill="#1A2A3C"/>
+<circle cx="1069.9" cy="142.3" r="14.0" fill="#2B3F55"/>
+<ellipse cx="741.5" cy="169.1" rx="21.0" ry="12.6" fill="#1A2A3C"/>
+<circle cx="741.5" cy="142.5" r="14.0" fill="#2B3F55"/>
+<ellipse cx="832.0" cy="170.2" rx="21.0" ry="12.6" fill="#1A2A3C"/>
+<circle cx="832.0" cy="143.6" r="14.0" fill="#2B3F55"/>
+<ellipse cx="693.2" cy="171.2" rx="21.0" ry="12.6" fill="#1A2A3C"/>
+<circle cx="693.2" cy="144.6" r="14.0" fill="#2B3F55"/>
+<ellipse cx="786.3" cy="171.4" rx="21.0" ry="12.6" fill="#1A2A3C"/>
+<circle cx="786.3" cy="144.8" r="14.0" fill="#2B3F55"/>
+<ellipse cx="924.7" cy="171.9" rx="21.0" ry="12.6" fill="#1A2A3C"/>
+<circle cx="924.7" cy="145.3" r="14.0" fill="#2B3F55"/>
+<ellipse cx="1111.6" cy="171.9" rx="21.0" ry="12.6" fill="#1A2A3C"/>
+<circle cx="1111.6" cy="145.3" r="14.0" fill="#2B3F55"/>
+<ellipse cx="966.7" cy="172.2" rx="21.0" ry="12.6" fill="#1A2A3C"/>
+<circle cx="966.7" cy="145.6" r="14.0" fill="#2B3F55"/>
+<ellipse cx="882.1" cy="174.2" rx="21.0" ry="12.6" fill="#1A2A3C"/>
+<circle cx="882.1" cy="147.6" r="14.0" fill="#2B3F55"/>
+<ellipse cx="1020.8" cy="174.5" rx="21.0" ry="12.6" fill="#1A2A3C"/>
+<circle cx="1020.8" cy="147.9" r="14.0" fill="#2B3F55"/>
+<ellipse cx="758.4" cy="215.2" rx="25.5" ry="15.3" fill="#1A2A3C"/>
+<circle cx="758.4" cy="182.9" r="17.0" fill="#2B3F55"/>
+<ellipse cx="875.4" cy="216.3" rx="25.5" ry="15.3" fill="#1A2A3C"/>
+<circle cx="875.4" cy="184.0" r="17.0" fill="#2B3F55"/>
+<ellipse cx="992.3" cy="217.9" rx="25.5" ry="15.3" fill="#1A2A3C"/>
+<circle cx="992.3" cy="185.6" r="17.0" fill="#2B3F55"/>
+<ellipse cx="697.9" cy="218.0" rx="25.5" ry="15.3" fill="#1A2A3C"/>
+<circle cx="697.9" cy="185.7" r="17.0" fill="#2B3F55"/>
+<ellipse cx="815.8" cy="220.4" rx="25.5" ry="15.3" fill="#1A2A3C"/>
+<circle cx="815.8" cy="188.1" r="17.0" fill="#2B3F55"/>
+<ellipse cx="1118.7" cy="221.2" rx="25.5" ry="15.3" fill="#1A2A3C"/>
+<circle cx="1118.7" cy="188.9" r="17.0" fill="#2B3F55"/>
+<ellipse cx="937.3" cy="221.3" rx="25.5" ry="15.3" fill="#1A2A3C"/>
+<circle cx="937.3" cy="189.0" r="17.0" fill="#2B3F55"/>
+<ellipse cx="1056.7" cy="221.4" rx="25.5" ry="15.3" fill="#1A2A3C"/>
+<circle cx="1056.7" cy="189.1" r="17.0" fill="#2B3F55"/>
+<ellipse cx="829.8" cy="267.2" rx="30.0" ry="18.0" fill="#1A2A3C"/>
+<circle cx="829.8" cy="229.2" r="20.0" fill="#2B3F55"/>
+<ellipse cx="887.5" cy="267.9" rx="30.0" ry="18.0" fill="#1A2A3C"/>
+<circle cx="887.5" cy="229.9" r="20.0" fill="#2B3F55"/>
+<ellipse cx="1026.8" cy="268.1" rx="30.0" ry="18.0" fill="#1A2A3C"/>
+<circle cx="1026.8" cy="230.1" r="20.0" fill="#2B3F55"/>
+<ellipse cx="687.3" cy="269.3" rx="30.0" ry="18.0" fill="#1A2A3C"/>
+<circle cx="687.3" cy="231.3" r="20.0" fill="#2B3F55"/>
+<ellipse cx="1086.9" cy="269.4" rx="30.0" ry="18.0" fill="#1A2A3C"/>
+<circle cx="1086.9" cy="231.4" r="20.0" fill="#2B3F55"/>
+<ellipse cx="955.4" cy="269.9" rx="30.0" ry="18.0" fill="#1A2A3C"/>
+<circle cx="955.4" cy="231.9" r="20.0" fill="#2B3F55"/>
+<ellipse cx="755.4" cy="273.1" rx="30.0" ry="18.0" fill="#1A2A3C"/>
+<circle cx="755.4" cy="235.1" r="20.0" fill="#2B3F55"/>
+<rect class="box" style="animation-delay:4.36s" x="665.3" y="209.3" width="44.0" height="44.0" rx="2" stroke="#B65CFF"/>
+<text class="lab t" style="animation-delay:4.36s" x="665.3" y="206.3" fill="#B65CFF">id 1</text>
+<rect class="box" style="animation-delay:1.83s" x="1046.4" y="97.1" width="26.0" height="26.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:1.76s" x="977.8" y="93.3" width="26.0" height="26.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:2.57s" x="908.7" y="129.3" width="32.0" height="32.0" rx="2" stroke="#B65CFF"/>
+<rect class="box" style="animation-delay:1.08s" x="880.1" y="62.8" width="22.0" height="22.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:1.72s" x="686.4" y="91.5" width="26.0" height="26.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:3.37s" x="856.4" y="165.0" width="38.0" height="38.0" rx="2" stroke="#B65CFF"/>
+<text class="lab t" style="animation-delay:3.37s" x="856.4" y="162.0" fill="#B65CFF">id 7</text>
+<rect class="box" style="animation-delay:4.32s" x="807.8" y="207.2" width="44.0" height="44.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:1.82s" x="1114.1" y="96.3" width="26.0" height="26.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:4.33s" x="865.5" y="207.9" width="44.0" height="44.0" rx="2" stroke="#B65CFF"/>
+<rect class="box" style="animation-delay:1.10s" x="1121.3" y="64.0" width="22.0" height="22.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:3.48s" x="1037.7" y="170.1" width="38.0" height="38.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:1.11s" x="944.3" y="64.2" width="22.0" height="22.0" rx="2" stroke="#B65CFF"/>
+<rect class="box" style="animation-delay:1.82s" x="870.1" y="96.6" width="26.0" height="26.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:1.18s" x="1058.6" y="67.5" width="22.0" height="22.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:1.10s" x="738.2" y="63.9" width="22.0" height="22.0" rx="2" stroke="#B65CFF"/>
+<rect class="box" style="animation-delay:1.80s" x="899.7" y="95.6" width="26.0" height="26.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:1.09s" x="1006.4" y="63.3" width="22.0" height="22.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:4.36s" x="1064.9" y="209.4" width="44.0" height="44.0" rx="2" stroke="#B65CFF"/>
+<text class="lab t" style="animation-delay:4.36s" x="1064.9" y="206.4" fill="#B65CFF">id 19</text>
+<rect class="box" style="animation-delay:1.74s" x="716.7" y="92.6" width="26.0" height="26.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:2.56s" x="770.3" y="128.8" width="32.0" height="32.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:1.78s" x="760.3" y="94.4" width="26.0" height="26.0" rx="2" stroke="#B65CFF"/>
+<rect class="box" style="animation-delay:1.07s" x="676.9" y="62.2" width="22.0" height="22.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:1.79s" x="1079.3" y="94.9" width="26.0" height="26.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:1.05s" x="710.2" y="61.6" width="22.0" height="22.0" rx="2" stroke="#B65CFF"/>
+<rect class="box" style="animation-delay:1.81s" x="792.0" y="95.7" width="26.0" height="26.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:1.05s" x="978.5" y="61.4" width="22.0" height="22.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:2.62s" x="866.1" y="131.6" width="32.0" height="32.0" rx="2" stroke="#B65CFF"/>
+<rect class="box" style="animation-delay:1.06s" x="820.7" y="61.7" width="22.0" height="22.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:1.14s" x="1086.4" y="65.7" width="22.0" height="22.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:4.37s" x="933.4" y="209.9" width="44.0" height="44.0" rx="2" stroke="#B65CFF"/>
+<text class="lab t" style="animation-delay:4.37s" x="933.4" y="206.9" fill="#B65CFF">id 31</text>
+<rect class="box" style="animation-delay:1.11s" x="790.9" y="64.5" width="22.0" height="22.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:1.06s" x="1027.2" y="61.9" width="22.0" height="22.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:4.44s" x="733.4" y="213.1" width="44.0" height="44.0" rx="2" stroke="#B65CFF"/>
+<rect class="box" style="animation-delay:2.51s" x="1053.9" y="126.3" width="32.0" height="32.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:2.51s" x="725.5" y="126.5" width="32.0" height="32.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:1.18s" x="854.3" y="67.6" width="22.0" height="22.0" rx="2" stroke="#B65CFF"/>
+<rect class="box" style="animation-delay:2.57s" x="1095.6" y="129.3" width="32.0" height="32.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:3.48s" x="1099.7" y="169.9" width="38.0" height="38.0" rx="2" stroke="#1FC8FF"/>
+<text class="lab t" style="animation-delay:3.48s" x="1099.7" y="166.9" fill="#1FC8FF">id 39</text>
+<rect class="box" style="animation-delay:3.35s" x="739.4" y="163.9" width="38.0" height="38.0" rx="2" stroke="#B65CFF"/>
+<rect class="box" style="animation-delay:1.73s" x="1016.9" y="91.9" width="26.0" height="26.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:2.58s" x="950.7" y="129.6" width="32.0" height="32.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:2.55s" x="677.2" y="128.6" width="32.0" height="32.0" rx="2" stroke="#B65CFF"/>
+<rect class="box" style="animation-delay:1.13s" x="761.8" y="65.1" width="22.0" height="22.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:3.48s" x="918.3" y="170.0" width="38.0" height="38.0" rx="2" stroke="#1FC8FF"/>
+<text class="lab t" style="animation-delay:3.48s" x="918.3" y="167.0" fill="#1FC8FF">id 45</text>
+<rect class="box" style="animation-delay:3.46s" x="796.8" y="169.1" width="38.0" height="38.0" rx="2" stroke="#B65CFF"/>
+<rect class="box" style="animation-delay:4.34s" x="1004.8" y="208.1" width="44.0" height="44.0" rx="2" stroke="#1FC8FF"/>
+<text class="lab t" style="animation-delay:4.34s" x="1004.8" y="205.1" fill="#1FC8FF">id 47</text>
+<rect class="box" style="animation-delay:2.53s" x="816.0" y="127.6" width="32.0" height="32.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:3.41s" x="973.3" y="166.6" width="38.0" height="38.0" rx="2" stroke="#B65CFF"/>
+<text class="lab t" style="animation-delay:3.41s" x="973.3" y="163.6" fill="#B65CFF">id 49</text>
+<rect class="box" style="animation-delay:1.20s" x="915.5" y="68.6" width="22.0" height="22.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:1.76s" x="829.9" y="93.4" width="26.0" height="26.0" rx="2" stroke="#1FC8FF"/>
+<rect class="box" style="animation-delay:2.62s" x="1004.8" y="131.9" width="32.0" height="32.0" rx="2" stroke="#B65CFF"/>
+<rect class="box" style="animation-delay:3.41s" x="678.9" y="166.7" width="38.0" height="38.0" rx="2" stroke="#1FC8FF"/>
+<text class="lab t" style="animation-delay:3.41s" x="678.9" y="163.7" fill="#1FC8FF">id 53</text>
+<rect class="box" style="animation-delay:1.85s" x="939.2" y="98.0" width="26.0" height="26.0" rx="2" stroke="#1FC8FF"/>
+<line x1="670" y1="205" x2="1180" y2="205" stroke="#FF3BD4" stroke-width="2"/><line x1="722" y1="22" x2="722" y2="238" stroke="#1FC8FF" stroke-width="2" stroke-opacity=".9"/><line x1="1128" y1="22" x2="1128" y2="238" stroke="#1FC8FF" stroke-width="2" stroke-opacity=".9"/>
+<rect class="scan" x="670" y="0" width="510" height="60" fill="url(#scan)"/>
+</g>
+<rect x="671" y="23" width="508" height="34" fill="#050607" fill-opacity=".8"/>
+<circle class="rec" cx="692" cy="42" r="5" fill="#FF3B5C"/><text x="704" y="47" class="t" font-size="12" fill="#C9D4E0">REC · ENTRANCE</text>
+<text x="1164" y="47" class="t" font-size="12" fill="#1FC8FF" text-anchor="end">inside: 0</text>
+</svg>
